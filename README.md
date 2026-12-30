@@ -12,19 +12,19 @@ Cards are grouped by content type and always show each app's newest release.
 
 ### 🎮 Games & Launchers
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/lewdzone.svg?grid=1" alt="LZ Launcher latest release" width="384" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/lewdzone.svg?grid=1" alt="LZ Launcher latest release" width="47%" style="margin:6px" /></a>
 
 ### 🎬 Video
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1" alt="YouTube latest release" width="384" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1" alt="R34V Player latest release" width="384" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1" alt="YouTube latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1" alt="R34V Player latest release" width="47%" style="margin:6px" /></a>
 
 ### 🎵 Music
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1" alt="Pandora latest release" width="384" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1" alt="YouTube Music latest release" width="384" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1" alt="Pandora latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1" alt="YouTube Music latest release" width="47%" style="margin:6px" /></a>
 
 ### 📚 Reading & Galleries
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1" alt="NH Reader latest release" width="384" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1" alt="R34G Player latest release" width="384" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1" alt="NH Reader latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1" alt="R34G Player latest release" width="47%" style="margin:6px" /></a>
 
 ## How releases appear here
 
