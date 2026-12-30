@@ -3,7 +3,7 @@
   "display_name": "HELIX Origin Release Hub",
   "abbreviation": "HOR",
   "category": "Organization",
-  "fallback_description": "Public display of all HELIX Origin app releases — mirrored release notes under slug-prefixed tags, release cards, and the official support hub for user issues across every app. Downloads live in the App Catalogue.",
+  "fallback_description": "Public display of all HELIX Origin app releases \u2014 mirrored release notes under slug-prefixed tags, release cards, and the official support hub for user issues across every app. Downloads live in the App Catalogue.",
   "featured": false,
   "docs_title": "HELIX Origin Release Hub",
   "docs_url": "https://store.helix-origin.club/",
@@ -16,6 +16,15 @@
   "topics": [
     "helix-origin",
     "releases",
-    "support"
+    "release-notes",
+    "changelog",
+    "support",
+    "catalogue",
+    "tauri",
+    "desktop-apps",
+    "android",
+    "windows",
+    "linux",
+    "macos"
   ]
 }
