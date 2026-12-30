@@ -1,0 +1,29 @@
+# ═══ HELIX Origin Releases — .gitignore ═══
+# Grouped by purpose. Generated output and local-only artifacts stay out of git.
+
+# ── Secrets & local config ───────────────────────
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+
+# ── Logs ─────────────────────────────────────────
+*.log
+logs/
+
+# ── OS & editors ─────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Agent artifacts (local-only, never tracked) ──
+/.opencode/
+AGENTS.md
+HANDOFF.md
+CLAUDE.md
+/.cursor/
+/.continue/
+research/
