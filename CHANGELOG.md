@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- **Security policy rewritten** for the Release Hub (was copied Forge test-gate text): notes-only mirror posture, sync token hygiene, advisory reporting.
+
 ### Added
 
 - **Renamed** from `releases` to `Release-Hub` (bare slug was redundant under the org).
