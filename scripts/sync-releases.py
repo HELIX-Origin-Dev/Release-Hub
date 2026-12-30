@@ -17,6 +17,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+import pathlib
 
 GL_API = 'https://gitlab.com/api/v4'
 GH_API = 'https://api.github.com'
@@ -117,6 +118,7 @@ def main():
     if not isinstance(projects, list):
         raise SystemExit(f'GitLab group list failed: {st} {projects}')
     created = updated = skipped = failed = 0
+    latest_by_slug = {}
     for proj in projects:
         slug = (proj.get('path') or '').lower()
         pid = proj.get('id')
@@ -129,6 +131,10 @@ def main():
             print(f'{slug}: releases list ERR {st}', flush=True)
             failed += 1
             continue
+        if rels:
+            first_tag = rels[0].get('tag_name') or ''
+            if first_tag:
+                latest_by_slug[slug] = first_tag
         for rel in rels:
             tag = rel.get('tag_name') or ''
             if not tag or (TAG_FILTER and tag != TAG_FILTER):
@@ -170,6 +176,27 @@ def main():
                 print(f'{gh_tag}: CREATE FAILED {st2} {resp}', flush=True)
                 failed += 1
             time.sleep(0.4)
+    # Keep README card wrappers pinned to each app's actual latest
+    # mirrored release. (SVG-internal links are inert inside <img>
+    # embeds, so the wrapper anchor is the clickable path on GitHub;
+    # an unpinned /releases list URL lands on whichever app's
+    # release happens to be newest overall.)
+    readme = pathlib.Path(__file__).resolve().parent.parent / 'README.md'
+    if readme.is_file() and latest_by_slug:
+        text = readme.read_text()
+        original = text
+        for slug, latest in sorted(latest_by_slug.items()):
+            pattern = re.compile(
+                r'(<a href=")https://github\.com/HELIX-Origin-Dev/Release-Hub/releases(?:/tag/[^"]*)?'
+                r'("><img src="https://health\.helix-origin\.club/catalog/release-card/'
+                + re.escape(slug) + r'\.svg)'
+            )
+            pinned = f'{slug}-{latest}'
+            text = pattern.sub(rf'\g<1>https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/{pinned}\2', text)
+        if text != original:
+            readme.write_text(text)
+            print('README card links refreshed to latest mirrored tags', flush=True)
+
     print(f'DONE created={created} updated={updated} skipped={skipped} failed={failed}')
 
 
