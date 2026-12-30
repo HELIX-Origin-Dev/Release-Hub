@@ -193,6 +193,15 @@ def main():
             )
             pinned = f'{slug}-{latest}'
             text = pattern.sub(rf'\g<1>https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/{pinned}\2', text)
+            # Cache-bust standard: GitHub's camo image proxy caches by
+            # full URL, so stale card renders otherwise stick. Tie the
+            # query to release identity (&v=<latest tag>) — a new
+            # release automatically busts its card, no manual bumps.
+            text = re.sub(
+                r'(release-card/' + re.escape(slug) + r'\.svg\?grid=1)(?:&v=[^"]*)?',
+                rf'\1&v={latest}',
+                text,
+            )
         if text != original:
             readme.write_text(text)
             print('README card links refreshed to latest mirrored tags', flush=True)
