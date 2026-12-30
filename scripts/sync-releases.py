@@ -21,7 +21,7 @@ import urllib.request
 GL_API = 'https://gitlab.com/api/v4'
 GH_API = 'https://api.github.com'
 GROUP = 'HELIX-Origin/Taurifier/Catalogue'
-GH_REPO = os.environ.get('GH_REPO', 'HELIX-Origin-Dev/releases').strip()
+GH_REPO = os.environ.get('GH_REPO', 'HELIX-Origin-Dev/Release-Hub').strip()
 SLUG_FILTER = (sys.argv[1] if len(sys.argv) > 1 else os.environ.get('SLUG', '')).strip().lower()
 TAG_FILTER = (sys.argv[2] if len(sys.argv) > 2 else os.environ.get('TAG', '')).strip()
 

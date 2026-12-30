@@ -1,11 +1,11 @@
 {
   "exclude": false,
-  "display_name": "HELIX Origin Releases",
+  "display_name": "HELIX Origin Release Hub",
   "abbreviation": "HOR",
   "category": "Organization",
   "fallback_description": "Public display of all HELIX Origin app releases — mirrored release notes under slug-prefixed tags, release cards, and the official support hub for user issues across every app. Downloads live in the App Catalogue.",
   "featured": false,
-  "docs_title": "HELIX Origin Releases",
+  "docs_title": "HELIX Origin Release Hub",
   "docs_url": "https://store.helix-origin.club/",
   "platforms": [
     "Windows",
