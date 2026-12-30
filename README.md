@@ -10,7 +10,7 @@ Cards are grouped by content type and always show each app's newest release.
 
 ### 🎮 Games & Launchers
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/lewdzone-v0.13.1-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/lewdzone.svg?grid=1&v=v0.13.1-rc.1" alt="LZ Launcher latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/lewdzone-v0.13.1"><img src="https://health.helix-origin.club/catalog/release-card/lewdzone.svg?grid=1&v=v0.13.1" alt="LZ Launcher latest release" width="47%" style="margin:6px" /></a>
 
 ### 🎬 Video
 
@@ -18,7 +18,7 @@ Cards are grouped by content type and always show each app's newest release.
 
 ### 🎵 Music
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/pandora-v0.1.1-rc.3"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1&v=v0.1.1-rc.3" alt="Pandora latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-music-v0.2.1"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1&v=v0.2.1" alt="YouTube Music latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/pandora-v0.1.1"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1&v=v0.1.1" alt="Pandora latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-music-v0.2.1"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1&v=v0.2.1" alt="YouTube Music latest release" width="47%" style="margin:6px" /></a>
 
 ### 📚 Reading & Galleries
 
