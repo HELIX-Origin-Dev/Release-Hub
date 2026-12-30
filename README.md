@@ -1,7 +1,5 @@
 # HELIX Origin Release Hub
 
-<p><a href="https://store.helix-origin.club/"><img src="https://health.helix-origin.club/catalog/release-card/lewdzone.svg" alt="Latest LZ Launcher release" height="88" /></a></p>
-
 The public display home for every HELIX Origin app release: each app's release notes are mirrored here (from the private catalogue source) under a slug-prefixed tag, and this repository is the official support hub for user issues across all apps.
 
 **Downloads stay on the store site** — head to the [App Catalogue](https://store.helix-origin.club/) to download installers for your platform. Nothing is hosted as GitHub release assets; GitHub shows the notes and the release cards below.
