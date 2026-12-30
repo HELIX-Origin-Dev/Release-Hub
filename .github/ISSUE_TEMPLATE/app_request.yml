@@ -1,0 +1,45 @@
+name: App Request
+description: Request a new HELIX Origin app (for example a wrapper profile for a website or service)
+title: "[App Request]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Site or service
+      description: The website or service this app should wrap or serve.
+      placeholder: "e.g. example.com — video site"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should the app do?
+      description: The core experience — browsing, playback, downloads, account features, anything essential.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you want it?
+      description: Your use case, and what you currently use instead (if anything).
+    validations:
+      required: true
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: Platforms needed
+      description: Which platforms should the app ship for?
+      options:
+        - Desktop only (Linux / Windows / macOS)
+        - Desktop + Android
+        - Desktop + Android + iOS
+        - Not sure — maintainer's call
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?
+      description: Login/account requirements, must-have features, similar apps for reference, or notes about the site (DRM, bot checks, region locks).
+      render: markdown
