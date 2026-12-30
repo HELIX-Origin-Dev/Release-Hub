@@ -1,8 +1,14 @@
 blank_issues_enabled: false
 contact_links:
+  - name: App Catalogue (downloads)
+    url: https://store.helix-origin.club/
+    about: Download releases for Linux, Windows, and Android — check your app version here first
+  - name: Documentation
+    url: https://docs.helix-origin.club/
+    about: User guides, troubleshooting, and developer documentation
   - name: HELIX Origin Discussions
     url: https://github.com/orgs/HELIX-Origin-Dev/discussions
     about: Ask questions and discuss project ideas with the community
-  - name: HELIX Origin Portal
-    url: https://www.helix-origin.club/
-    about: Project catalog, live CI status, and community guestbook
+  - name: Report a vulnerability
+    url: https://github.com/HELIX-Origin-Dev/Release-Hub/security/advisories/new
+    about: Privately report security issues — never file them as public issues

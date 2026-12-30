@@ -1,8 +1,24 @@
 name: Bug Report
-description: Report broken behavior, a crash, or a regression
+description: Report broken behavior, a crash, or a regression in any HELIX Origin app
 title: "[Bug]: "
 labels: ["bug"]
 body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      description: Which app is affected?
+      options:
+        - LZ Launcher
+        - NH Reader
+        - Pandora
+        - R34V Player
+        - R34G Player
+        - YouTube
+        - YouTube Music
+        - Other (explain below)
+    validations:
+      required: true
   - type: textarea
     id: what-happened
     attributes:
@@ -23,8 +39,8 @@ body:
   - type: input
     id: version-os
     attributes:
-      label: Version / Commit & OS
-      placeholder: "e.g. v0.2.0 (or main branch) on Windows 11"
+      label: App Version & OS
+      placeholder: "e.g. LZ Launcher v0.13.1-rc.1 on Windows 11"
     validations:
       required: true
   - type: textarea

@@ -1,8 +1,24 @@
 name: Feature Request
-description: Suggest a new feature or improvement
+description: Suggest a new feature or improvement for any HELIX Origin app
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      description: Which app should get this feature?
+      options:
+        - LZ Launcher
+        - NH Reader
+        - Pandora
+        - R34V Player
+        - R34G Player
+        - YouTube
+        - YouTube Music
+        - Other / not app-specific (explain below)
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:
