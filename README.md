@@ -1,12 +1,12 @@
 # HELIX Origin Release Hub
 
-The public display home for every HELIX Origin app release: each app's release notes are mirrored here (from the private catalogue source) under a slug-prefixed tag, and this repository is the official support hub for user issues across all apps.
+The public display home for every public HELIX Origin release — apps, frameworks, crates, and plugins: release notes are mirrored here under slug-prefixed tags, and this repository is the official support hub for user issues across all public projects.
 
-**Downloads stay on the store site** — head to the [App Catalogue](https://store.helix-origin.club/) to download installers for your platform. Nothing is hosted as GitHub release assets; GitHub shows the notes and the release cards below.
+**App downloads stay on the store site** — head to the [App Catalogue](https://store.helix-origin.club/) to download installers for your platform. Alpha and beta testing builds live directly on each project's releases page rather than the store. Nothing is hosted as GitHub release assets; GitHub shows the notes and the release cards below.
 
-## Latest releases
+## Latest Releases
 
-Cards are grouped by content type and always show each app's newest release.
+Cards are grouped by project category and always show each project's newest release.
 
 ### 🎮 Games & Launchers
 
@@ -24,13 +24,25 @@ Cards are grouped by content type and always show each app's newest release.
 
 <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/nh-reader-v0.10.0"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1&v=v0.10.0" alt="NH Reader latest release" width="47%" style="margin:6px" /></a>
 
-## How releases appear here
+### 🛠️ Frameworks & Tools
 
-When an app ships a release (alpha, beta, release candidate, or stable), its notes are mirrored into this repository as a GitHub release tagged `<app-slug>-<version>` — for example `lewdzone-v0.13.1-rc.1`. Release cards above always point at each app's newest build, icon included. Card images are cache-busted by release tag (`&v=<latest tag>`, maintained automatically by the sync) so GitHub's image proxy can never serve a stale card.
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.9.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.9.0-rc.1" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
+
+### 📦 Crates
+
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-crate-adshield-v0.2.0-rc.2"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-crate-adshield.svg?grid=1&v=v0.2.0-rc.2" alt="Taurifier Crate AdShield latest release" width="47%" style="margin:6px" /></a>
+
+### 🔌 Plugins
+
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-download-engine-v0.2.0-rc.2"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-download-engine.svg?grid=1&v=v0.2.0-rc.2" alt="Taurifier Plugin Download Engine latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-mpris-v0.1.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-mpris.svg?grid=1&v=v0.1.0-rc.1" alt="Taurifier Plugin MPRIS latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-tray-v0.1.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-tray.svg?grid=1&v=v0.1.0-rc.1" alt="Taurifier Plugin Tray latest release" width="47%" style="margin:6px" /></a>
+
+## How Releases Appear Here
+
+When any public project ships a release (alpha, beta, release candidate, or stable), its notes are mirrored into this repository as a GitHub release tagged `<project-slug>-<version>` — for example `taurifier-v55.9.0-rc.1` or `lewdzone-v0.14.0`. Release cards above always point at each project's newest build, icon included. Card images are cache-busted by release tag (`&v=<latest tag>`, maintained automatically by the sync) so GitHub's image proxy never serves a stale card.
 
 ## Support
 
-Found a bug or want a feature in any HELIX Origin app? Please open an issue in this repository — it is the official support hub for all of them. Security vulnerabilities should be reported privately (see [SECURITY.md](SECURITY.md)), never in public issues.
+Found a bug or want a feature in any HELIX Origin project? Please open an issue in this repository — it is the official support hub for all of them. Security vulnerabilities should be reported privately (see [SECURITY.md](SECURITY.md)), never in public issues.
 
 ## Links
 
