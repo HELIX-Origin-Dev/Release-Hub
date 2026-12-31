@@ -14,7 +14,7 @@ Cards are grouped by content type and always show each app's newest release.
 
 ### 🎬 Video
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-v0.2.0"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1&v=v0.2.0" alt="YouTube latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34v-player-v0.9.0"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1&v=v0.9.0" alt="R34V Player latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34g-player-v0.3.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1&v=v0.3.0-rc.1" alt="R34G Player latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-v0.2.0"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1&v=v0.2.0" alt="YouTube latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34v-player-v0.10.0"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1&v=v0.10.0" alt="R34V Player latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34g-player-v0.3.0"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1&v=v0.3.0" alt="R34G Player latest release" width="47%" style="margin:6px" /></a>
 
 ### 🎵 Music
 
