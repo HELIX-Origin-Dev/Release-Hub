@@ -41,7 +41,7 @@ Cards are grouped by project category and always show each project's newest rele
 
 ### 🤖 AI & Agents
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/gemini-v0.1.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/gemini.svg?grid=1&v=v0.1.0-rc.1" alt="Gemini latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/gemini-v0.1.1-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/gemini.svg?grid=1&v=v0.1.1-beta.1" alt="Gemini latest release" width="47%" style="margin:6px" /></a>
 
 ### 🛠️ Frameworks & Tools
 
