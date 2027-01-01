@@ -39,9 +39,13 @@ Cards are grouped by project category and always show each project's newest rele
 
 <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/nh-reader-v0.12.1"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1&v=v0.12.1" alt="NH Reader latest release" width="47%" style="margin:6px" /></a>
 
+### 🤖 AI & Agents
+
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/gemini-v0.1.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/gemini.svg?grid=1&v=v0.1.0-rc.1" alt="Gemini latest release" width="47%" style="margin:6px" /></a>
+
 ### 🛠️ Frameworks & Tools
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.14.3"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.14.3" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.14.4"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.14.4" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
 
 ### 📦 Crates
 
