@@ -21,27 +21,27 @@ Cards are grouped by project category and always show each project's newest rele
 
 ### 🎬 Video
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-v0.2.0"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1&v=v0.2.0" alt="YouTube latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34v-player-v0.10.0"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1&v=v0.10.0" alt="R34V Player latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34g-player-v0.3.0"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1&v=v0.3.0" alt="R34G Player latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-v0.3.0"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1&v=v0.3.0" alt="YouTube latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34v-player-v0.11.0"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1&v=v0.11.0" alt="R34V Player latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34g-player-v0.4.0"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1&v=v0.4.0" alt="R34G Player latest release" width="47%" style="margin:6px" /></a>
 
 ### 🎵 Music
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/pandora-v0.1.1"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1&v=v0.1.1" alt="Pandora latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-music-v0.2.1"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1&v=v0.2.1" alt="YouTube Music latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/pandora-v0.2.0"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1&v=v0.2.0" alt="Pandora latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-music-v0.2.2"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1&v=v0.2.2" alt="YouTube Music latest release" width="47%" style="margin:6px" /></a>
 
 ### 📚 Reading & Galleries
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/nh-reader-v0.10.0"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1&v=v0.10.0" alt="NH Reader latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/nh-reader-v0.11.0"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1&v=v0.11.0" alt="NH Reader latest release" width="47%" style="margin:6px" /></a>
 
 ### 🛠️ Frameworks & Tools
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.9.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.9.0-rc.1" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.12.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.12.0" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
 
 ### 📦 Crates
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-crate-adshield-v0.2.0-rc.2"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-crate-adshield.svg?grid=1&v=v0.2.0-rc.2" alt="Taurifier Crate AdShield latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-crate-adshield-v0.2.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-crate-adshield.svg?grid=1&v=v0.2.0" alt="Taurifier Crate AdShield latest release" width="47%" style="margin:6px" /></a>
 
 ### 🔌 Plugins
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-download-engine-v0.2.0-rc.2"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-download-engine.svg?grid=1&v=v0.2.0-rc.2" alt="Taurifier Plugin Download Engine latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-mpris-v0.1.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-mpris.svg?grid=1&v=v0.1.0-rc.1" alt="Taurifier Plugin MPRIS latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-tray-v0.1.0-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-tray.svg?grid=1&v=v0.1.0-rc.1" alt="Taurifier Plugin Tray latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-download-engine-v0.3.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-download-engine.svg?grid=1&v=v0.3.0" alt="Taurifier Plugin Download Engine latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-mpris-v0.1.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-mpris.svg?grid=1&v=v0.1.0" alt="Taurifier Plugin MPRIS latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-tray-v0.2.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-tray.svg?grid=1&v=v0.2.0" alt="Taurifier Plugin Tray latest release" width="47%" style="margin:6px" /></a>
 
 ## How Releases Appear Here
 
