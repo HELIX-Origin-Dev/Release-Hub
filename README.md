@@ -33,7 +33,7 @@ Cards are grouped by project category and always show each project's newest rele
 
 ### 🛠️ Frameworks & Tools
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.12.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.12.1" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.14.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.14.0" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
 
 ### 📦 Crates
 
