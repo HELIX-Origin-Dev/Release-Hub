@@ -1,5 +1,13 @@
 # HELIX Origin Release Hub
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/branding/banners/readme-banner-1280x320-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset=".github/branding/banners/readme-banner-1280x320-light.png">
+    <img src=".github/branding/banners/readme-banner-1280x320-dark.png" alt="HELIX Origin Release Hub banner" width="100%">
+  </picture>
+</p>
+
 <p>
   <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/issues"><img src="https://img.shields.io/github/issues/HELIX-Origin-Dev/Release-Hub?label=Issues&amp;style=plastic&amp;labelColor=090b12&amp;color=818cf8" alt="Issues" height="22" /></a>
   <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/commits/main"><img src="https://img.shields.io/github/last-commit/HELIX-Origin-Dev/Release-Hub?label=Updated&amp;style=plastic&amp;labelColor=090b12&amp;color=38bdf8" alt="Last Updated" height="22" /></a>
