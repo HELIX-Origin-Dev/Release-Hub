@@ -1,5 +1,12 @@
 # HELIX Origin Release Hub
 
+<p>
+  <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/issues"><img src="https://img.shields.io/github/issues/HELIX-Origin-Dev/Release-Hub?label=Issues&amp;style=plastic&amp;labelColor=090b12&amp;color=818cf8" alt="Issues" height="22" /></a>
+  <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/commits/main"><img src="https://img.shields.io/github/last-commit/HELIX-Origin-Dev/Release-Hub?label=Updated&amp;style=plastic&amp;labelColor=090b12&amp;color=38bdf8" alt="Last Updated" height="22" /></a>
+  <a href="https://store.helix-origin.club/"><img src="https://img.shields.io/badge/Store-store.helix--origin.club-22c55e?style=plastic&amp;labelColor=090b12" alt="App Store" height="22" /></a>
+  <a href="https://health.helix-origin.club/"><img src="https://img.shields.io/badge/Health-health.helix--origin.club-38bdf8?style=plastic&amp;labelColor=090b12" alt="System Health" height="22" /></a>
+</p>
+
 The public display home for every public HELIX Origin release — apps, frameworks, crates, and plugins: release notes are mirrored here under slug-prefixed tags, and this repository is the official support hub for user issues across all public projects.
 
 **App downloads stay on the store site** — head to the [App Catalogue](https://store.helix-origin.club/) to download installers for your platform. Alpha and beta testing builds live directly on each project's releases page rather than the store. Nothing is hosted as GitHub release assets; GitHub shows the notes and the release cards below.
