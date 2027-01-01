@@ -25,23 +25,23 @@ Cards are grouped by project category and always show each project's newest rele
 
 ### 🎮 Games & Launchers
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/lewdzone-v0.15.2-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/lewdzone.svg?grid=1&v=v0.15.2-beta.1" alt="LZ Launcher latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/lewdzone-v0.15.3-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/lewdzone.svg?grid=1&v=v0.15.3-beta.1" alt="LZ Launcher latest release" width="47%" style="margin:6px" /></a>
 
 ### 🎬 Video
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-v0.3.0-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1&v=v0.3.0-beta.1" alt="YouTube latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34v-player-v0.12.1-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1&v=v0.12.1-beta.1" alt="R34V Player latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34g-player-v0.5.1-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1&v=v0.5.1-beta.1" alt="R34G Player latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-v0.3.1-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/youtube.svg?grid=1&v=v0.3.1-beta.1" alt="YouTube latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34v-player-v0.12.2-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/r34v-player.svg?grid=1&v=v0.12.2-beta.1" alt="R34V Player latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/r34g-player-v0.5.2-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/r34g-player.svg?grid=1&v=v0.5.2-beta.1" alt="R34G Player latest release" width="47%" style="margin:6px" /></a>
 
 ### 🎵 Music
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/pandora-v0.2.0-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1&v=v0.2.0-beta.1" alt="Pandora latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-music-v0.2.2-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1&v=v0.2.2-beta.1" alt="YouTube Music latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/pandora-v0.2.1-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/pandora.svg?grid=1&v=v0.2.1-beta.1" alt="Pandora latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/youtube-music-v0.2.3-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/youtube-music.svg?grid=1&v=v0.2.3-beta.1" alt="YouTube Music latest release" width="47%" style="margin:6px" /></a>
 
 ### 📚 Reading & Galleries
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/nh-reader-v0.12.1-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1&v=v0.12.1-beta.1" alt="NH Reader latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/nh-reader-v0.12.2-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/nh-reader.svg?grid=1&v=v0.12.2-beta.1" alt="NH Reader latest release" width="47%" style="margin:6px" /></a>
 
 ### 🤖 AI & Agents
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/gemini-v0.1.1-beta.1"><img src="https://health.helix-origin.club/catalog/release-card/gemini.svg?grid=1&v=v0.1.1-beta.1" alt="Gemini latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/gemini-v0.1.1-rc.1"><img src="https://health.helix-origin.club/catalog/release-card/gemini.svg?grid=1&v=v0.1.1-rc.1" alt="Gemini latest release" width="47%" style="margin:6px" /></a>
 
 ### 🛠️ Frameworks & Tools
 
