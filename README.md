@@ -33,7 +33,7 @@ Cards are grouped by project category and always show each project's newest rele
 
 ### 🛠️ Frameworks & Tools
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.12.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.12.0" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-v55.12.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier.svg?grid=1&v=v55.12.1" alt="Taurifier latest release" width="47%" style="margin:6px" /></a>
 
 ### 📦 Crates
 
@@ -41,7 +41,7 @@ Cards are grouped by project category and always show each project's newest rele
 
 ### 🔌 Plugins
 
-<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-download-engine-v0.3.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-download-engine.svg?grid=1&v=v0.3.0" alt="Taurifier Plugin Download Engine latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-mpris-v0.1.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-mpris.svg?grid=1&v=v0.1.0" alt="Taurifier Plugin MPRIS latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-tray-v0.2.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-tray.svg?grid=1&v=v0.2.0" alt="Taurifier Plugin Tray latest release" width="47%" style="margin:6px" /></a>
+<a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-download-engine-v0.3.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-download-engine.svg?grid=1&v=v0.3.1" alt="Taurifier Plugin Download Engine latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-mpris-v0.1.0"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-mpris.svg?grid=1&v=v0.1.0" alt="Taurifier Plugin MPRIS latest release" width="47%" style="margin:6px" /></a> <a href="https://github.com/HELIX-Origin-Dev/Release-Hub/releases/tag/taurifier-plugin-tray-v0.2.1"><img src="https://health.helix-origin.club/catalog/release-card/taurifier-plugin-tray.svg?grid=1&v=v0.2.1" alt="Taurifier Plugin Tray latest release" width="47%" style="margin:6px" /></a>
 
 ## How Releases Appear Here
 
